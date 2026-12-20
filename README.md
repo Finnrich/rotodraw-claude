@@ -25,4 +25,6 @@ Python mit svgelements, shapely 2.x, trimesh, manifold3d, numpy; Vorschauen mit 
 - `g17.txt` – Glyphen-Umriss für die zwei SVG-`<text>`-Elemente „17“ (Arial Rounded MT Bold, erzeugt mit `glyph.ps1`).
 - `sim.py` – Zuordnung Loch → Schritt für die Mumin-Zahlenebene (Positionen von Hand).
 
-Die SVG-Quelldateien liegen nicht im Repo (siehe unten).
+SVG-Quellen in `svg/`: bisher nur Hannes ver2 (Scheiben- und Zahlenebene). Neu bauen:
+`python3 scripts/v4.py <ordner-mit-g17.txt> "svg/Rotodraw Hannes ver2 Scheibe.svg" "svg/Rotodraw Hannes ver2 Zahlen.svg" out.stl 2.6 1.0 0.4`
+Die SVGs von Mumin, M ver2 und der ersten Hannes-Scheibe fehlen noch.
